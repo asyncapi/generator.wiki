@@ -8,4 +8,7 @@
 
 3. **Documentation**: Update the relevant [Generator documentation](https://www.asyncapi.com/docs/tools/generator) to accurately reflect the changes introduced in the PR, ensuring users and contributors have up-to-date guidance.
 
-4. **Commit History**: Contributors should avoid force-pushing as much as possible. It makes it harder to track incremental changes and review the latest updates.
+4. **Comments and JSDoc**: Write clear and consistent JSDoc comments for functions, including parameter types, return values, and error conditions, so others can easily understand and use the code.
+
+5. **Commit History**: Contributors should avoid force-pushing as much as possible. It makes it harder to track incremental changes and review the latest updates.
+
