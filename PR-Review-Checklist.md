@@ -16,4 +16,4 @@
 
 7. **Commit History**: Contributors should avoid force-pushing as much as possible. It makes it harder to track incremental changes and review the latest updates.
 
-8. **Respect and Re-evaluate Design Principles**: Template development in the `packages/` directory follows a set of [Assumptions and Principles](https://github.com/asyncapi/generator/blob/master/packages/README.md#assumptions-and-principles). Always follow these guidelines during development. If any principle feels outdated or no longer applicable, start a discussion these principles are meant to evolve with the project.
+8. **Template Design Principles Alignment**: While reviewing template-related changes in the `packages/` directory, ensure they align with the [Assumptions and Principles](https://github.com/asyncapi/generator/blob/master/packages/README.md#assumptions-and-principles). If any principle feels outdated or no longer applicable, start a discussion these principles are meant to evolve with the project.
