@@ -1,5 +1,5 @@
 ### What reviewer looks at during PR review
-The following are ideal points maintainers look for during review. However, in some cases such as very large or complex PRs—it’s often better to create follow‑up issues rather than address everything in a single PR. This keeps the scope manageable and makes it easier for maintainers to review and merge incremental improvements.
+The following are ideal points maintainers look for during review. 
 
 1. **PR Title**: Use a concise title that follows our [Conventional Commits](https://github.com/asyncapi/generator/blob/master/CONTRIBUTING.md#conventional-commits) guidelines and clearly summarizes the change using [imperative mood](https://cbea.ms/git-commit/#imperative) (it means `spoken or written as if giving a command or instruction`, like "add new helper for listing operations")
     > **Note** - In Generator, prepend `feat:` or `fix:` in PR title only when PATCH/MINOR release must be triggered.
@@ -18,3 +18,5 @@ The following are ideal points maintainers look for during review. However, in s
 1. **Commit History**: Contributors should avoid force-pushing as much as possible. It makes it harder to track incremental changes and review the latest updates.
 
 1. **Template Design Principles Alignment**: While reviewing template-related changes in the `packages/` directory, ensure they align with the [Assumptions and Principles](https://github.com/asyncapi/generator/blob/master/packages/README.md#assumptions-and-principles). If any principle feels outdated or no longer applicable, start a discussion these principles are meant to evolve with the project.
+
+1. **Reduce Scope When Needed**: If an issue or PR feels too large or complex, consider splitting it and creating follow-up issues. Smaller, focused PRs are easier to review and merge.
